@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أسرة القديسة بربارة لمغتربي بني مزار بالقاهرة</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Iconify -->
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <style></style>
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader">
+      <div class="loader-cross"></div>
+      <div class="loader-text">
+        أسرة القديسة بربارة لمغتربين بني مزار بالقاهرة
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="#home" class="nav-brand">
+          <div class="nav-brand-icon">
+            <span class="iconify" data-icon="mdi:cross-outline"></span>
+          </div>
+          <div class="nav-brand-text">
+            أسرة القديسة بربارة<br /><span
+              style="font-size: 11px; opacity: 0.7; font-weight: 500"
+              >لمغتربين بني مزار بالقاهرة</span
+            >
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">الرئيسية</a></li>
+          <li><a href="#about">عن الأسرة</a></li>
+          <li><a href="#activities">الأنشطة</a></li>
+          <li><a href="#gallery">المعرض</a></li>
+          <li><a href="#team">الخدام المسؤلين</a></li>
+          <li><a href="#contact" class="nav-cta">تواصل معنا</a></li>
+        </ul>
+        <button
+          class="mobile-toggle"
+          id="mobileToggle"
+          aria-label="فتح القائمة"
+        >
+          <span class="iconify" data-icon="mdi:menu"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <button
+        class="mobile-menu-close"
+        id="mobileClose"
+        aria-label="إغلاق القائمة"
+      >
+        <span class="iconify" data-icon="mdi:close"></span>
+      </button>
+      <a href="#home">الرئيسية</a>
+      <a href="#about">عن الأسرة</a>
+      <a href="#activities">الأنشطة</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#team">الخدام المسؤلين</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+
+    <!-- ═══════════ Hero Section ═══════════ -->
+    <section class="hero" id="home">
+      <div class="hero-pattern"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-content">
+        <div class="hero-icon-frame">
+          <img src="./image/lwjهw-aarD.jpeg" alt="أيقونة القديسة بربارة" />
+        </div>
+        <div class="hero-badge">
+          <span
+            class="iconify"
+            data-icon="mdi:cross"
+            style="font-size: 16px"
+          ></span>
+          اذْهَبِ انْظُرْ سَلاَمَةَ إِخْوَتِكَ وَسَلاَمَةَ الْغَنَمِ وَرُدَّ لِي
+          خَبَراً
+        </div>
+        <h1>
+          أسرة القديسة بربارة<br />لمغتربين <span>بني مزار</span> بالقاهرة
+        </h1>
+        <p class="hero-subtitle">"حيث تجد العائلة والدفء بعيداً عن الديار"</p>
+        <p class="hero-desc">
+          بيتك الثاني في القاهرة — نحن عائلتك الروحية التي تقدم الدعم والمحبة
+          لكل طالب من أبناء بني مزار المغتربين، في رحلتهم التعليمية والحياتية
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary">
+            <span class="iconify" data-icon="mdi:heart-outline"></span>
+            تعرّف علينا
+          </a>
+          <a href="#activities" class="btn btn-outline">
+            <span class="iconify" data-icon="mdi:calendar-star"></span>
+            أنشطتنا
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>اكتشف المزيد</span>
+        <span
+          class="iconify"
+          data-icon="mdi:chevron-down"
+          style="font-size: 20px"
+        ></span>
+      </div>
+    </section>
+
+    <!-- ═══════════ Quote Banner ═══════════ -->
+    <div class="quote-banner">
+      <blockquote>
+        "محبة بعضكم لبعضٍ هي المحبة التي بها يعرف الجميع أنكم تلاميذي"
+        <cite>— يوحنا ١٣: ٣٥</cite>
+      </blockquote>
+    </div>
+
+    <!-- ═══════════ About Section ═══════════ -->
+    <section class="section section-beige" id="about">
+      <div class="pattern-bg-subtle"></div>
+      <div class="container" style="position: relative; z-index: 1">
+        <div class="about-grid">
+          <div class="about-image-wrapper reveal">
+            <div class="about-image-main">
+              <img src="./image/lwjهw-aarD.jpeg" alt="صورة روحية" />
+            </div>
+            <div class="about-image-badge">
+              <div class="number">+20</div>
+              <div class="label">عاماً من الخدمة</div>
+            </div>
+          </div>
+          <div class="about-content reveal reveal-delay-2">
+            <h3>📚 قصتنا</h3>
+            <h2>عائلتك الروحية في القاهرة</h2>
+            <div class="divider-gold" style="margin: 0 0 20px"></div>
+            <p>
+              تأسست أسرة القديسة بربارة لمغتربي بني مزار بالقاهرة من قلب إيماني
+              حقيقي بإدراك احتياجات أبنائنا الطلاب الذين تركوا بني مزار الحبيبة
+              بحثاً عن العلم في العاصمة.
+            </p>
+            <p>
+              منذ تأسيسها وهي تمثل بيتاً ثانياً يوفر الجو الروحي الدافئ والسند
+              الاجتماعي لكل طالب، ليشعر أنه ليس وحيداً بل محاط بعائلة تحبه وتهتم
+              به.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <span class="iconify" data-icon="mdi:cross-outline"></span>
+                حياة روحية متعمقة
+              </div>
+              <div class="about-feature">
+                <span
+                  class="iconify"
+                  data-icon="mdi:account-group-outline"
+                ></span>
+                مجتمع داعم ومتكامل
+              </div>
+              <div class="about-feature">
+                <span class="iconify" data-icon="mdi:school-outline"></span>
+                دعم أكاديمي للطلاب
+              </div>
+              <div class="about-feature">
+                <span class="iconify" data-icon="mdi:hand-heart-outline"></span>
+                خدمة ومحبة بلا حدود
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Patriarch Blessing ═══════════ -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">بركة أبوية</div>
+          <h2 class="section-title">تحت ظل الرعاية الروحية</h2>
+        </div>
+        <div class="patriarch-section reveal reveal-delay-1">
+          <div class="patriarch-card">
+            <img
+              src="./image/Pope-Tawadros-II-Header.png"
+              alt="صورة قداسة البابا"
+              class="patriarch-img"
+            />
+            <h4>قداسة البابا تواضروس الثاني</h4>
+            <div class="title">بابا الإسكندرية وبطريرك الكرازة المرقسية</div>
+            <p>
+              "بارك الرب خدمتكم ومحبتكم لإخوتكم الطلاب، فأنتم تمثلون الكنيسة
+              الحيّة التي تحمل همّ كل إنسان وتسعى لكي يبقى الجميع في المحبة."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Stats Section ═══════════ -->
+    <section class="section section-beige" style="padding: 60px 0">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-number" data-count="300">0</div>
+            <div class="stat-label">طالب وطالبة</div>
+          </div>
+          <div class="stat-card reveal reveal-delay-1">
+            <div class="stat-number" data-count="100">0</div>
+            <div class="stat-label">نشاط سنوياً</div>
+          </div>
+          <div class="stat-card reveal reveal-delay-2">
+            <div class="stat-number" data-count="20">0</div>
+            <div class="stat-label">عاماً من الخدمة</div>
+          </div>
+          <div class="stat-card reveal reveal-delay-3">
+            <div class="stat-number" data-count="45">0</div>
+            <div class="stat-label">عضو باللجنة الخدمية</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Services ═══════════ -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">ما نقدمه</div>
+          <h2 class="section-title">خدماتنا لأبناء بني مزار</h2>
+          <p class="section-desc">
+            نسعى لتوفير بيئة شاملة تدعم الطالب روحياً واجتماعياً وأكاديمياً
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <span class="iconify" data-icon="mdi:cross"></span>
+            </div>
+            <h4>حياة صلاة وعبادة</h4>
+            <p>قداسات أسبوعية، سهرات صلاة، أجبية جماعية وتراتيل روحية</p>
+          </div>
+          <div class="service-card reveal reveal-delay-1">
+            <div class="service-icon">
+              <span
+                class="iconify"
+                data-icon="mdi:book-open-page-variant-outline"
+              ></span>
+            </div>
+            <h4>دراسات روحية</h4>
+            <p>مجموعات دراسة الكتاب المقدس والكتب الروحية والسنكسار</p>
+          </div>
+          <div class="service-card reveal reveal-delay-2">
+            <div class="service-icon">
+              <span class="iconify" data-icon="mdi:school-outline"></span>
+            </div>
+            <h4>دعم أكاديمي</h4>
+            <p>توجيه دراسي، تبادل الخبرات، ودعم في مراحل الامتحانات</p>
+          </div>
+          <div class="service-card reveal reveal-delay-3">
+            <div class="service-icon">
+              <span class="iconify" data-icon="mdi:hand-heart-outline"></span>
+            </div>
+            <h4>دعم اجتماعي</h4>
+            <p>مساعدات مادية للطلاب المحتاجين ومتابعة أحوالهم الشخصية</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Activities Section ═══════════ -->
+    <section class="section section-beige" id="activities">
+      <div class="pattern-bg-subtle"></div>
+      <div class="container" style="position: relative; z-index: 1">
+        <div class="section-header reveal">
+          <div class="section-label">أنشطتنا</div>
+          <h2 class="section-title">فعاليات ولقاءات قادمة</h2>
+          <p class="section-desc">
+            نحرص على توفير أنشطة متنوعة تجمع بين الروحانية والمرح والتعلم
+          </p>
+        </div>
+        <div class="activities-grid">
+          <div class="activity-card reveal">
+            <div class="activity-card-img">
+              <img
+                src="https://picsum.photos/seed/church-prayer/600/400.jpg"
+                alt="قداس أسبوعي"
+              />
+              <div class="activity-date-badge">كل أحد</div>
+            </div>
+            <div class="activity-card-body">
+              <span class="tag">روحي</span>
+              <h3>القداس الأسبوعي والإفطار المشترك</h3>
+              <p>
+                نلتقي كل أحد للصلاة معاً ثم نتشارك وجبة الإفطار في جو عائلي دافئ
+              </p>
+            </div>
+            <div class="activity-card-footer">
+              <div class="meta">
+                <span class="iconify" data-icon="mdi:clock-outline"></span>
+                ٨:٠٠ صباحاً
+              </div>
+              <div class="meta">
+                <span class="iconify" data-icon="mdi:map-marker-outline"></span>
+                كنيسة القديسة بربارة
+              </div>
+            </div>
+          </div>
+          <div class="activity-card reveal reveal-delay-1">
+            <div class="activity-card-img">
+              <img
+                src="https://picsum.photos/seed/bible-study-group/600/400.jpg"
+                alt="دراسة روحية"
+              />
+              <div class="activity-date-badge">أربعاء</div>
+            </div>
+            <div class="activity-card-body">
+              <span class="tag">تعليمي</span>
+              <h3>مجموعة دراسة الكتاب المقدس</h3>
+              <p>ندرس سفراً من الكتاب المقدس أسبوعياً مع شرح وتأملات مشتركة</p>
+            </div>
+            <div class="activity-card-footer">
+              <div class="meta">
+                <span class="iconify" data-icon="mdi:clock-outline"></span>
+                ٦:٠٠ مساءً
+              </div>
+              <div class="meta">
+                <span
+                  class="iconify"
+                  data-icon="mdi:account-group-outline"
+                ></span>
+                مفتوح للجميع
+              </div>
+            </div>
+          </div>
+          <div class="activity-card reveal reveal-delay-2">
+            <div class="activity-card-img">
+              <img
+                src="https://picsum.photos/seed/youth-trip-outdoor/600/400.jpg"
+                alt="رحلة خلوة"
+              />
+              <div class="activity-date-badge">شهرياً</div>
+            </div>
+            <div class="activity-card-body">
+              <span class="tag">اجتماعي</span>
+              <h3>رحلات وخلويات روحية</h3>
+              <p>رحلات ترفيهية وروحية شهرياً لتقوية الروابط بين أبناء الأسرة</p>
+            </div>
+            <div class="activity-card-footer">
+              <div class="meta">
+                <span class="iconify" data-icon="mdi:clock-outline"></span>
+                يوم كامل
+              </div>
+              <div class="meta">
+                <span class="iconify" data-icon="mdi:bus"></span>
+                نقل متاح
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Quote 2 ═══════════ -->
+    <div class="quote-banner">
+      <blockquote>
+        "كونوا محبة بعضكم لبعضٍ كما أحببتكم أنا، بهذا يعرف الجميع أنكم تلاميذي"
+        <cite>— يوحنا ١٥: ١٢</cite>
+      </blockquote>
+    </div>
+
+    <!-- ═══════════ Gallery Section ═══════════ -->
+    <section class="section section-white" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">ألبوم الصور</div>
+          <h2 class="section-title">لحظات من حياتنا معاً</h2>
+          <p class="section-desc">
+            ذكريات جميلة تجمع بين الفرح والروحانية والمحبة
+          </p>
+        </div>
+        <div class="gallery-grid reveal">
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="./image/1.jpg" alt="" srcset="" />
+            <div class="gallery-overlay">
+              <span>لقطة جماعية — لقاء نهاية العام</span>
+            </div>
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="./image/2.png" alt="سهرات صلاة" />
+            <div class="gallery-overlay">
+              <span>سهرات صلاة روحية</span>
+            </div>
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="./image/3.png" alt="إفطار مشترك" />
+            <div class="gallery-overlay">
+              <span>الإفطار المشترك</span>
+            </div>
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="./image/3.png" alt="رحلة خلوة" />
+            <div class="gallery-overlay">
+              <span>رحلة خلوية روحية</span>
+            </div>
+          </div>
+          <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="./image/1.jpg" alt="تراتيل" />
+            <div class="gallery-overlay">
+              <span>فترة تراتيل</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+      <button class="lightbox-close" aria-label="إغلاق">
+        <span class="iconify" data-icon="mdi:close"></span>
+      </button>
+      <img src="" alt="صورة مكبرة" id="lightboxImg" />
+    </div>
+
+    <!-- ═══════════ Team Section ═══════════ -->
+    <section class="section section-beige" id="team">
+      <div class="pattern-bg-subtle"></div>
+      <div class="container" style="position: relative; z-index: 1">
+        <div class="section-header reveal">
+          <div class="section-label">فريق الخدمة</div>
+          <h2 class="section-title">القيادة الخدمية للأسرة</h2>
+          <p class="section-desc">
+            فريق متفاني يعمل بحب لخدمة أبناء بني مزار بالقاهرة
+          </p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar">
+              <img
+                src="https://picsum.photos/seed/priest-portrait-1/200/200.jpg"
+                alt="ال أبونا"
+              />
+            </div>
+            <h4>القس يوحنا أنور</h4>
+            <div class="role">المشرف الروحي</div>
+            <p>الراعي الروحي للأسرة ومرشد أبنائها في حياتهم الإيمانية</p>
+          </div>
+          <div class="team-card reveal reveal-delay-1">
+            <div class="team-avatar">
+              <img
+                src="https://picsum.photos/seed/young-man-leader/200/200.jpg"
+                alt="مكرم"
+              />
+            </div>
+            <h4>مكرم سمير فوزي</h4>
+            <div class="role">مسؤول الأسرة</div>
+            <p>ينسق الأنشطة واللقاءات ويحرص على استمرارية الخدمة</p>
+          </div>
+          <div class="team-card reveal reveal-delay-2">
+            <div class="team-avatar">
+              <img
+                src="https://picsum.photos/seed/young-woman-copt/200/200.jpg"
+                alt="مارينا"
+              />
+            </div>
+            <h4>مارينا مجدي عزيز</h4>
+            <div class="role">مسؤولة الشئون الاجتماعية</div>
+            <p>تتابع احتياجات الطلاب وتنسق المساعدات والزيارات</p>
+          </div>
+          <div class="team-card reveal reveal-delay-3">
+            <div class="team-avatar">
+              <img
+                src="https://picsum.photos/seed/young-man-student/200/200.jpg"
+                alt="بيتر"
+              />
+            </div>
+            <h4>بيمن جرجس حنا</h4>
+            <div class="role">مسؤول النشاطات</div>
+            <p>يخطط وينفذ البرامج والرحلات والفعاليات المختلفة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Contact Section ═══════════ -->
+    <section class="section section-white" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">تواصل معنا</div>
+          <h2 class="section-title">نحب أن نسمع منك</h2>
+          <p class="section-desc">
+            سواء كنت طالباً جديداً أو ترغب في المشاركة بالخدمة، بابنا مفتوح
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-info-cards">
+              <div class="contact-info-card">
+                <span class="iconify" data-icon="mdi:map-marker-outline"></span>
+                <div>
+                  <h5>العنوان</h5>
+                  <p>كنيسة القديسة بربارة<br />شارع الفجالة، القاهرة</p>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <span class="iconify" data-icon="mdi:phone-outline"></span>
+                <div>
+                  <h5>الهاتف</h5>
+                  <a href="tel:+201234567890" dir="ltr">+20 123 456 7890</a>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <span class="iconify" data-icon="mdi:email-outline"></span>
+                <div>
+                  <h5>البريد الإلكتروني</h5>
+                  <a href="mailto:info@stbarbara-bm.org"
+                    >info@stbarbara-bm.org</a
+                  >
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <span class="iconify" data-icon="mdi:clock-outline"></span>
+                <div>
+                  <h5>ميعاد اللقاء الأسبوعي</h5>
+                  <p>كل أحد الساعة ٨ صباحاً</p>
+                </div>
+              </div>
+            </div>
+            <h4
+              style="
+                font-size: 14px;
+                font-weight: 700;
+                color: var(--dark);
+                margin-bottom: 12px;
+              "
+            >
+              تابعنا على
+            </h4>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="فيسبوك">
+                <span class="iconify" data-icon="mdi:facebook"></span>
+              </a>
+              <a href="#" class="social-link" aria-label="يوتيوب">
+                <span class="iconify" data-icon="mdi:youtube"></span>
+              </a>
+              <a href="#" class="social-link" aria-label="إنستجرام">
+                <span class="iconify" data-icon="mdi:instagram"></span>
+              </a>
+              <a href="#" class="social-link" aria-label="تيك توك">
+                <span class="iconify" data-icon="ic:baseline-tiktok"></span>
+              </a>
+              <a href="#" class="social-link" aria-label="تليجرام">
+                <span class="iconify" data-icon="mdi:telegram"></span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-form reveal reveal-delay-2">
+            <h3>أرسل لنا رسالة</h3>
+            <form id="contactForm" onsubmit="handleSubmit(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>الاسم بالكامل</label>
+                  <input type="text" placeholder="أدخل اسمك" required />
+                </div>
+                <div class="form-group">
+                  <label>رقم الهاتف</label>
+                  <input
+                    type="tel"
+                    placeholder="٠١xx xxx xxxx"
+                    dir="ltr"
+                    style="text-align: right"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>البريد الإلكتروني (اختياري)</label>
+                <input
+                  type="email"
+                  placeholder="example@email.com"
+                  dir="ltr"
+                  style="text-align: right"
+                />
+              </div>
+              <div class="form-group">
+                <label>الغرض من التواصل</label>
+                <select required>
+                  <option value="" disabled selected>اختر...</option>
+                  <option>طالب جديد أريد الانضمام</option>
+                  <option>الاستفسار عن الأنشطة</option>
+                  <option>طلب مساعدة</option>
+                  <option>الرغبة في المشاركة بالخدمة</option>
+                  <option>اقتراح أو ملاحظة</option>
+                  <option>أخرى</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>رسالتك</label>
+                <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+              </div>
+              <button type="submit" class="btn-submit">
+                <span class="iconify" data-icon="mdi:send-outline"></span>
+                إرسال الرسالة
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ Footer ═══════════ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-brand" style="margin-bottom: 8px">
+              <div class="nav-brand-icon">
+                <span class="iconify" data-icon="mdi:cross-outline"></span>
+              </div>
+              <div class="nav-brand-text" style="color: var(--white)">
+                أسرة القديسة بربارة<br /><span
+                  style="font-size: 11px; opacity: 0.6; font-weight: 500"
+                  >لمغتربي بني مزار بالقاهرة</span
+                >
+              </div>
+            </div>
+            <p>
+              أسرة روحية تخدم أبناء بني مزار الطلاب بالقاهرة، تقدم لهم الدعم
+              الروحي والاجتماعي والأكاديمي في إطار من المحبة والإخاء.
+            </p>
+          </div>
+          <div>
+            <h4>روابط سريعة</h4>
+            <ul class="footer-links">
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#about">عن الأسرة</a></li>
+              <li><a href="#activities">الأنشطة</a></li>
+              <li><a href="#gallery">المعرض</a></li>
+              <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>خدماتنا</h4>
+            <ul class="footer-links">
+              <li><a href="#">حياة صلاة</a></li>
+              <li><a href="#">دراسات روحية</a></li>
+              <li><a href="#">دعم أكاديمي</a></li>
+              <li><a href="#">رحلات وخلويات</a></li>
+              <li><a href="#">مساعدات اجتماعية</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>تواصل</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="tel:+201234567890" dir="ltr">+20 123 456 7890</a>
+              </li>
+              <li>
+                <a href="mailto:info@stbarbara-bm.org">info@stbarbara-bm.org</a>
+              </li>
+              <li><a href="#">شارع الفجالة، القاهرة</a></li>
+            </ul>
+            <div class="social-links" style="margin-top: 16px">
+              <a
+                href="#"
+                class="social-link"
+                style="
+                  border-color: rgba(255, 255, 255, 0.1);
+                  color: rgba(255, 255, 255, 0.5);
+                "
+                aria-label="فيسبوك"
+              >
+                <span class="iconify" data-icon="mdi:facebook"></span>
+              </a>
+              <a
+                href="#"
+                class="social-link"
+                style="
+                  border-color: rgba(255, 255, 255, 0.1);
+                  color: rgba(255, 255, 255, 0.5);
+                "
+                aria-label="يوتيوب"
+              >
+                <span class="iconify" data-icon="mdi:youtube"></span>
+              </a>
+              <a
+                href="#"
+                class="social-link"
+                style="
+                  border-color: rgba(255, 255, 255, 0.1);
+                  color: rgba(255, 255, 255, 0.5);
+                "
+                aria-label="إنستجرام"
+              >
+                <span class="iconify" data-icon="mdi:instagram"></span>
+              </a>
+              <a
+                href="#"
+                class="social-link"
+                style="
+                  border-color: rgba(255, 255, 255, 0.1);
+                  color: rgba(255, 255, 255, 0.5);
+                "
+                aria-label="تليجرام"
+              >
+                <span class="iconify" data-icon="mdi:telegram"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          @جميع الحقوق محفوظة لاسرة القديسة بربارة لمغتربين بني مزار بالقاهرة
+          2026
+          <span></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a
+      href="https://wa.me/201234567890?text=مرحباً، أريد الاستفسار عن الأسرة"
+      class="whatsapp-btn"
+      target="_blank"
+      aria-label="تواصل عبر واتساب"
+    >
+      <span class="iconify" data-icon="mdi:whatsapp"></span>
+    </a>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="العودة للأعلى">
+      <span class="iconify" data-icon="mdi:chevron-up"></span>
+    </button>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+      <span class="iconify" data-icon="mdi:check-circle"></span>
+      <span id="toastMessage">تم إرسال رسالتك بنجاح!</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
